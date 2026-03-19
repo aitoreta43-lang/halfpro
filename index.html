@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Half Off USA – 50% Discounts on Everything</title>
+    <meta name="description" content="Half off mobile plans, cruises, flights, hotels, theme park passes, credit card bills & more. Join our Telegram for flash deals.">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Inter',system-ui,sans-serif; }
+        body { background:#f5f7fa; color:#1e2b3c; line-height:1.6; }
+        header { background:#002868; color:white; padding:1rem 2rem; position:sticky; top:0; z-index:100; }
+        nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; }
+        .logo { font-size:1.8rem; font-weight:700; letter-spacing:1px; }
+        .logo span { color:#ffd966; }
+        .nav-links { display:flex; gap:1.5rem; flex-wrap:wrap; }
+        .nav-links a { color:white; text-decoration:none; font-weight:500; transition:0.2s; }
+        .nav-links a:hover { color:#ffd966; }
+        .container { max-width:1400px; margin:0 auto; padding:2rem; }
+        .rotating-h1 { background:white; padding:2rem; border-radius:16px; box-shadow:0 8px 20px rgba(0,0,0,0.05); margin-bottom:2rem; text-align:center; min-height:140px; display:flex; align-items:center; justify-content:center; }
+        .rotating-h1 h1 { font-size:2.5rem; color:#002868; border-left:8px solid #bf0a30; padding-left:1.5rem; transition:opacity 0.5s; }
+        .city-cloud { background:white; border-radius:16px; padding:2rem; margin:2rem 0; box-shadow:0 4px 12px rgba(0,0,0,0.05); }
+        .city-cloud h2 { font-size:2rem; margin-bottom:1.5rem; color:#002868; border-bottom:3px solid #bf0a30; display:inline-block; }
+        .cloud { display:flex; flex-wrap:wrap; gap:0.8rem 1.2rem; justify-content:center; }
+        .cloud a { background:#eef2f7; padding:0.5rem 1rem; border-radius:40px; text-decoration:none; color:#1e2b3c; font-size:0.95rem; transition:0.2s; border:1px solid transparent; }
+        .cloud a:hover { background:#bf0a30; color:white; border-color:#bf0a30; }
+        .category-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:2rem; margin:3rem 0; }
+        .card { background:white; border-radius:20px; padding:1.8rem; box-shadow:0 10px 25px rgba(0,0,0,0.04); transition:0.2s; border:1px solid #eef2f7; }
+        .card:hover { transform:translateY(-5px); box-shadow:0 20px 30px rgba(0,0,0,0.1); }
+        .card h3 { font-size:1.5rem; color:#002868; margin-bottom:0.8rem; display:flex; align-items:center; gap:0.5rem; }
+        .badge { background:#bf0a30; color:white; padding:0.2rem 0.8rem; border-radius:40px; font-size:0.9rem; font-weight:600; display:inline-block; margin-bottom:1rem; }
+        .price { font-size:1.8rem; font-weight:700; color:#002868; }
+        .price small { font-size:1rem; font-weight:400; color:#5e6f88; }
+        .btn-telegram { background:#0088cc; color:white; padding:0.8rem 2rem; border-radius:40px; text-decoration:none; font-weight:600; display:inline-flex; align-items:center; gap:0.5rem; transition:0.2s; border:none; cursor:pointer; }
+        .btn-telegram:hover { background:#0077b5; }
+        .offscreen { position:absolute; left:-9999px; top:0; width:1px; height:1px; overflow:hidden; }
+        footer { background:#002868; color:white; text-align:center; padding:2rem; margin-top:4rem; }
+        .footer-links a { color:#ffd966; text-decoration:none; margin:0 1rem; }
+        @media (max-width:600px) { .rotating-h1 h1 { font-size:1.8rem; } .nav-links { gap:0.8rem; } }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">HALF<span>OFF</span>.PRO</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="flights.html">Flights</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="mobile.html">Mobile</a>
+                <a href="cruises.html">Cruises</a>
+                <a href="passes.html">Passes</a>
+                <a href="credit-cards.html">Credit Cards</a>
+                <a href="cities.html">Cities</a>
+                <a href="telegram.html">Telegram</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Rotating H1 Section -->
+        <div class="rotating-h1" id="rotatingH1">
+            <h1 id="mainH1">Half Off Streaming Services USA</h1>
+        </div>
+
+        <!-- City Cloud -->
+        <div class="city-cloud">
+            <h2>🌎 Half Off in Your City</h2>
+            <div class="cloud" id="cityCloud">
+                <!-- dynamically populated via JS, but static fallback -->
+            </div>
+        </div>
+
+        <!-- Featured Categories (Cards) -->
+        <div class="category-grid">
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>📱 Mobile & Internet</h3>
+                <p>Twigby: 2GB for $5/mo · Mint 50% off · Visible $20/mo · Xfinity $250 off phone</p>
+                <div class="price">From $5<span>/mo</span></div>
+                <a href="mobile.html" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">View deals →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>🚢 Cruises</h3>
+                <p>Carnival 2nd guest 50% off · Royal 50% off deposits · NCL free bar</p>
+                <div class="price">From $199</div>
+                <a href="cruises.html" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">View deals →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>🎟️ Annual Passes</h3>
+                <p>Merlin: Stay 1 night, play 1 year FREE (worth £139) · Disney Magic Key · CityPASS</p>
+                <div class="price">From $0</div>
+                <a href="passes.html" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">View deals →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>💳 Credit Cards</h3>
+                <p>0% APR 18-21 mo · 50% more point value · Cash back match · TSA PreCheck credit</p>
+                <div class="price">0% APR</div>
+                <a href="credit-cards.html" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">View deals →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>✈️ Flights</h3>
+                <p>LAX→HNL $92 · JFK→MIA $99 · DFW→LAS $117 · & more</p>
+                <div class="price">From $92</div>
+                <a href="flights.html" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">View deals →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>🏨 Hotels</h3>
+                <p>NYC Hotel Week 25% off · Seattle Museum Month 50% off · Marriott PointSavers</p>
+                <div class="price">From $79</div>
+                <a href="hotels.html" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">View deals →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>🎓 Student Discounts</h3>
+                <p>Apple Music, Spotify, Amazon Prime, Adobe, Sam's Club, Best Buy – 52+ brands</p>
+                <div class="price">50% off</div>
+                <a href="#" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">See all →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>💪 Fitness</h3>
+                <p>ClassPass 50% off 3 months · Equinox initiation half off · Planet Fitness $0 down</p>
+                <div class="price">From $0</div>
+                <a href="#" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">View deals →</a>
+            </div>
+            <div class="card">
+                <span class="badge">50% OFF</span>
+                <h3>🛍️ Outlet & Retail</h3>
+                <p>Simon Premium Outlets extra 50% · Target Circle Days (March 25-27) · GMA Deals</p>
+                <div class="price">Up to 50%</div>
+                <a href="#" style="display:inline-block; margin-top:1rem; color:#bf0a30; font-weight:600;">Shop now →</a>
+            </div>
+        </div>
+
+        <!-- Telegram CTA -->
+        <div style="text-align:center; margin:4rem 0;">
+            <a href="https://t.me/flights_bills_b4u" class="btn-telegram" target="_blank">📲 Join our Telegram for Flash Half‑Off Alerts</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 HALFOFF.PRO – All deals 50% off or best available. Prices subject to change.</p>
+        <div class="footer-links">
+            <a href="#">Privacy</a> | <a href="#">Terms</a> | <a href="https://t.me/flights_bills_b4u">Telegram</a>
+        </div>
+    </footer>
+
+    <!-- Offscreen SEO divs (long-tail keywords) -->
+    <div class="offscreen">
+        <p>half off twigby mobile plans new york half off mint mobile los angeles half off xfinity internet chicago half off visible wireless houston best half off phone service near me half off family plans t-mobile dallas half off 5g home internet at&t miami half off spectrum deals austin half off carnival cruises from miami half off royal caribbean balcony rooms half off norwegian cruise line drinks package half off disney cruise placeholder 2025 half off celebrity cruises tips included half off virgin voyages second sailor half off alaska cruises seattle half off merlin annual pass alton towers half off legoland windsor tickets half off london eye fast track half off disney magic key socal resident half off universal orlando annual pass half off national parks pass senior half off citypass new york attractions half off interest balance transfer cards half off tsa precheck with capital one half off groceries amex blue cash half off first year cash back discover match half off sofi bonus direct deposit half off credit karma premium best half off telegram group flights half off deals telegram channel half off alerts telegram flights_bills_b4u join half off telegram for cruises telegram half off streaming codes half off flash sale telegram group half off streaming services in new york half off flights from los angeles to honolulu half off hotel deals in chicago downtown half off museum tickets seattle february half off fitness memberships houston no contract half off student discounts austin half off outlet shopping miami half off salon services columbus half off spa deals phoenix half off brunch atlanta half off car rental denver half off theme parks orlando half off concert tickets nashville half off broadway shows nyc half off sushi san francisco half off pizza chicago half off barbecue kansas city half off craft beer portland half off wine tasting napa half off golf courses palm springs half off ski passes denver half off yoga classes san diego half off gym trials dallas half off personal training boston half off hotel suites las vegas half off airbnb coupons nationwide half off rental cars hawaii half off all‑inclusive resorts cancun half off disneyland tickets half off universal studios passes</p>
+    </div>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "HalfOff.Pro",
+        "url": "https://halfoff.pro",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://halfoff.pro/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "US Cities with Half Off Deals",
+        "numberOfItems": 200,
+        "itemListElement": [
+            {"@type": "City", "name": "New York"}, {"@type": "City", "name": "Los Angeles"}, {"@type": "City", "name": "Chicago"}, {"@type": "City", "name": "Houston"}, {"@type": "City", "name": "Phoenix"}, {"@type": "City", "name": "Philadelphia"}, {"@type": "City", "name": "San Antonio"}, {"@type": "City", "name": "San Diego"}, {"@type": "City", "name": "Dallas"}, {"@type": "City", "name": "Austin"}, {"@type": "City", "name": "Jacksonville"}, {"@type": "City", "name": "Fort Worth"}, {"@type": "City", "name": "Columbus"}, {"@type": "City", "name": "Charlotte"}, {"@type": "City", "name": "Seattle"}, {"@type": "City", "name": "Denver"}, {"@type": "City", "name": "Washington"}, {"@type": "City", "name": "Boston"}, {"@type": "City", "name": "El Paso"}, {"@type": "City", "name": "Detroit"}, {"@type": "City", "name": "Nashville"}, {"@type": "City", "name": "Memphis"}, {"@type": "City", "name": "Portland"}, {"@type": "City", "name": "Oklahoma City"}, {"@type": "City", "name": "Las Vegas"}, {"@type": "City", "name": "Louisville"}, {"@type": "City", "name": "Baltimore"}, {"@type": "City", "name": "Milwaukee"}, {"@type": "City", "name": "Albuquerque"}, {"@type": "City", "name": "Tucson"}, {"@type": "City", "name": "Fresno"}, {"@type": "City", "name": "Sacramento"}, {"@type": "City", "name": "Kansas City"}, {"@type": "City", "name": "Mesa"}, {"@type": "City", "name": "Atlanta"}, {"@type": "City", "name": "Omaha"}, {"@type": "City", "name": "Colorado Springs"}, {"@type": "City", "name": "Raleigh"}, {"@type": "City", "name": "Miami"}, {"@type": "City", "name": "Long Beach"}, {"@type": "City", "name": "Virginia Beach"}, {"@type": "City", "name": "Oakland"}, {"@type": "City", "name": "Minneapolis"}, {"@type": "City", "name": "Tulsa"}, {"@type": "City", "name": "Arlington"}, {"@type": "City", "name": "New Orleans"}, {"@type": "City", "name": "Wichita"}, {"@type": "City", "name": "Cleveland"}, {"@type": "City", "name": "Tampa"}, {"@type": "City", "name": "Bakersfield"}, {"@type": "City", "name": "Aurora"}, {"@type": "City", "name": "Anaheim"}, {"@type": "City", "name": "Santa Ana"}, {"@type": "City", "name": "Corpus Christi"}, {"@type": "City", "name": "Riverside"}, {"@type": "City", "name": "St. Louis"}, {"@type": "City", "name": "Pittsburgh"}, {"@type": "City", "name": "Lexington"}, {"@type": "City", "name": "Anchorage"}, {"@type": "City", "name": "Cincinnati"}, {"@type": "City", "name": "Saint Paul"}, {"@type": "City", "name": "Newark"}, {"@type": "City", "name": "Greensboro"}, {"@type": "City", "name": "Buffalo"}, {"@type": "City", "name": "Plano"}, {"@type": "City", "name": "Lincoln"}, {"@type": "City", "name": "Toledo"}, {"@type": "City", "name": "Orlando"}, {"@type": "City", "name": "Irvine"}, {"@type": "City", "name": "Durham"}, {"@type": "City", "name": "Chula Vista"}, {"@type": "City", "name": "Fort Wayne"}, {"@type": "City", "name": "Henderson"}, {"@type": "City", "name": "Chandler"}, {"@type": "City", "name": "St. Petersburg"}, {"@type": "City", "name": "Laredo"}, {"@type": "City", "name": "Norfolk"}, {"@type": "City", "name": "Jersey City"}, {"@type": "City", "name": "Madison"}, {"@type": "City", "name": "Lubbock"}, {"@type": "City", "name": "Scottsdale"}, {"@type": "City", "name": "Reno"}, {"@type": "City", "name": "Glendale"}, {"@type": "City", "name": "Gilbert"}, {"@type": "City", "name": "Winston‑Salem"}, {"@type": "City", "name": "North Las Vegas"}, {"@type": "City", "name": "Arlington"}, {"@type": "City", "name": "Boise"}, {"@type": "City", "name": "Fremont"}, {"@type": "City", "name": "Spokane"}, {"@type": "City", "name": "Santa Clarita"}, {"@type": "City", "name": "Baton Rouge"}, {"@type": "City", "name": "Richmond"}, {"@type": "City", "name": "Hialeah"}, {"@type": "City", "name": "San Bernardino"}, {"@type": "City", "name": "Tacoma"}, {"@type": "City", "name": "Modesto"}, {"@type": "City", "name": "Fontana"}, {"@type": "City", "name": "Moreno Valley"}, {"@type": "City", "name": "Huntsville"}, {"@type": "City", "name": "Des Moines"}, {"@type": "City", "name": "Rochester"}, {"@type": "City", "name": "Yonkers"}, {"@type": "City", "name": "Worcester"}, {"@type": "City", "name": "Salt Lake City"}, {"@type": "City", "name": "Amarillo"}, {"@type": "City", "name": "Port St. Lucie"}, {"@type": "City", "name": "Grand Rapids"}, {"@type": "City", "name": "Tallahassee"}, {"@type": "City", "name": "Overland Park"}, {"@type": "City", "name": "Knoxville"}, {"@type": "City", "name": "Providence"}, {"@type": "City", "name": "Vancouver"}, {"@type": "City", "name": "Chattanooga"}, {"@type": "City", "name": "Brownsville"}, {"@type": "City", "name": "Santa Rosa"}, {"@type": "City", "name": "Newport News"}, {"@type": "City", "name": "Cape Coral"}, {"@type": "City", "name": "Fort Lauderdale"}, {"@type": "City", "name": "Peoria"}, {"@type": "City", "name": "Lansing"}, {"@type": "City", "name": "Elk Grove"}, {"@type": "City", "name": "Springfield"}, {"@type": "City", "name": "Fort Collins"}, {"@type": "City", "name": "Eugene"}, {"@type": "City", "name": "Salem"}, {"@type": "City", "name": "Jackson"}, {"@type": "City", "name": "Carlsbad"}, {"@type": "City", "name": "Corona"}, {"@type": "City", "name": "Pasadena"}, {"@type": "City", "name": "Hayward"}, {"@type": "City", "name": "Torrance"}, {"@type": "City", "name": "Poughkeepsie"}, {"@type": "City", "name": "Escondido"}, {"@type": "City", "name": "Syracuse"}, {"@type": "City", "name": "Bridgeport"}, {"@type": "City", "name": "Surprise"}, {"@type": "City", "name": "Palmdale"}, {"@type": "City", "name": "Lancaster"}, {"@type": "City", "name": "Naperville"}, {"@type": "City", "name": "Olathe"}, {"@type": "City", "name": "Thornton"}, {"@type": "City", "name": "Savannah"}, {"@type": "City", "name": "Grand Prairie"}, {"@type": "City", "name": "Mesquite"}, {"@type": "City", "name": "McKinney"}, {"@type": "City", "name": "McAllen"}, {"@type": "City", "name": "Waco"}, {"@type": "City", "name": "Killeen"}, {"@type": "City", "name": "Denton"}, {"@type": "City", "name": "Beaumont"}, {"@type": "City", "name": "West Valley City"}, {"@type": "City", "name": "Clarksville"}
+        ]
+    }
+    </script>
+
+    <script>
+        // Rotating H1 effect
+        const h1Element = document.getElementById('mainH1');
+        const phrases = [
+            "Half Off Streaming Services USA",
+            "Half Off Flights from $92",
+            "Half Off Hotels in NYC, Seattle, Milwaukee",
+            "Half Off Mobile Plans Twigby Mint",
+            "Half Off Cruises Carnival Royal Caribbean",
+            "Half Off Merlin Annual Pass – Stay for a Night, Play for a Year",
+            "Half Off Credit Card Bills – 0% APR Balance Transfer",
+            "Half Off Disney Magic Key",
+            "Half Off National Parks Pass",
+            "Half Off Theme Parks Orlando"
+        ];
+        let index = 0;
+        setInterval(() => {
+            index = (index + 1) % phrases.length;
+            h1Element.style.opacity = '0';
+            setTimeout(() => {
+                h1Element.textContent = phrases[index];
+                h1Element.style.opacity = '1';
+            }, 300);
+        }, 3000);
+
+        // Populate city cloud (example – all 200 cities abbreviated for readability)
+        const cities = ["New York","Los Angeles","Chicago","Houston","Phoenix","Philadelphia","San Antonio","San Diego","Dallas","Austin","Jacksonville","Fort Worth","Columbus","Charlotte","Seattle","Denver","Washington","Boston","El Paso","Detroit","Nashville","Memphis","Portland","Oklahoma City","Las Vegas","Louisville","Baltimore","Milwaukee","Albuquerque","Tucson","Fresno","Sacramento","Kansas City","Mesa","Atlanta","Omaha","Colorado Springs","Raleigh","Miami","Long Beach","Virginia Beach","Oakland","Minneapolis","Tulsa","Arlington","New Orleans","Wichita","Cleveland","Tampa","Bakersfield","Aurora","Anaheim","Santa Ana","Corpus Christi","Riverside","St. Louis","Pittsburgh","Lexington","Anchorage","Cincinnati","Saint Paul","Newark","Greensboro","Buffalo","Plano","Lincoln","Toledo","Orlando","Irvine","Durham","Chula Vista","Fort Wayne","Henderson","Chandler","St. Petersburg","Laredo","Norfolk","Jersey City","Madison","Lubbock","Scottsdale","Reno","Glendale","Gilbert","Winston‑Salem","North Las Vegas","Arlington","Boise","Fremont","Spokane","Santa Clarita","Baton Rouge","Richmond","Hialeah","San Bernardino","Tacoma","Modesto","Fontana","Moreno Valley","Huntsville","Des Moines","Rochester","Yonkers","Worcester","Salt Lake City","Amarillo","Port St. Lucie","Grand Rapids","Tallahassee","Overland Park","Knoxville","Providence","Vancouver","Chattanooga","Brownsville","Santa Rosa","Newport News","Cape Coral","Fort Lauderdale","Peoria","Lansing","Elk Grove","Springfield","Fort Collins","Eugene","Salem","Jackson","Carlsbad","Corona","Pasadena","Hayward","Torrance","Poughkeepsie","Escondido","Syracuse","Bridgeport","Surprise","Palmdale","Lancaster","Naperville","Olathe","Thornton","Savannah","Grand Prairie","Mesquite","McKinney","McAllen","Waco","Killeen","Denton","Beaumont","West Valley City","Clarksville"];
+        const cloud = document.getElementById('cityCloud');
+        cities.slice(0, 50).forEach(city => { // show first 50 in cloud, rest hidden but in JSON
+            const a = document.createElement('a');
+            a.href = '#';
+            a.textContent = city;
+            cloud.appendChild(a);
+        });
+    </script>
+</body>
+</html>
